@@ -2,7 +2,7 @@
 
 * 격자데이터 작성용 원본데이터의 메타 정보
 
-| 분류 | 항목| 좌표계 | 기관 | 다운경로 | 사용파일 | Format | 비고 _
+| 분류 | 항목| 좌표계 | 기관 | 다운경로 | 사용파일 | Format | 비고 |
 |:----:| :----:| :----:| :----:| :----:| :----:| :----:| :----:| 
 |Exposure| 인구 | EPSG 5179 | 국토지리정보원 | [**국토통계지도**](http://map.ngii.go.kr/ms/map/NlipMap.do?tabGb=statsMap) | 인구 --> 총인구 | Shape | |
 |Exposure| 건물| EPSG 5179 |행정안전부| [**도로명전자지도**](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=mainJusoLayer) | 건물 | Shape| |
