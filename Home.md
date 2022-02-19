@@ -6,7 +6,7 @@
 
 
 * Grid-based FDRI의 특징
-   - RISK = Hazard x Exposure x Vulnerability x Capacity의 각 항목별 정의를 충실하게 따르도록 대리변수를 선정하였다.
+   - 위험도 정의중 하나인 RISK = (Hazard x Exposure x Vulnerability) / Capacity 의 각 항목별 정의를 충실하게 따르도록 대리변수를 선정하였다.
    - 위험도 분석에서 Hazard별 **피해영향범위** 개념 따르기 위해 홍수 재난의 피해영향범위(침수범위)를 의미하는 [**환경부 홍수위험지도, 행안부 홍수범람예상도**](https://github.com/floodmodel/Grid_based_FDRI/tree/main/Grid_Flood_Hazard_Map) 전국 자료를 사용하였다.
    - 년도별 위험도 변화를 평가할 수 있도록 정부에서 매년(또는 격년) 제공되는 지속 가능한 대리변수를 사용하였다.
    - 격자단위 분석을 기본으로 하여 필요시 행정구역, 표준유역 등의 범위로 변환하여 사용할 수 있도록 하였다.
