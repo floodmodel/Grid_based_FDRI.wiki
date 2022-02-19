@@ -18,11 +18,7 @@
 * Grid based FDRI에서 사용되는 항목별 세부지표(대리변수)는 다음과 같다.  
 ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure3_1.PNG) </br>
    
-## 메타 정보 </br>
 
-* 격자데이터 작성용 원본데이터의 메타 정보에 대해 정리한 것이다. 
-* 원본데이터 수집 링크 :  [**국토통계지도**](http://map.ngii.go.kr/ms/map/NlipMap.do?tabGb=statsMap) , [**도로명전자지도**](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=mainJusoLayer) 
-    ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure1_1.PNG) </br>
 
 
 ## 감사의 글  
