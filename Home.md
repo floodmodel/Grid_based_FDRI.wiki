@@ -16,7 +16,7 @@
 
 ## 세부지표
 * Grid based FDRI에서 사용되는 항목별 세부지표(대리변수)는 다음과 같다.  
-![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure3.PNG) ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure4.PNG)</br>
+![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure3_1.PNG) </br>
    
 ## 메타 정보 </br>
 
