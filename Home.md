@@ -5,10 +5,10 @@
 
 * Grid-based FDRI의 특징
    - RISK = Hazard x Exposure x Vulnerability x Capacity의 각 항목별 정의를 충실하게 따르도록 대리변수를 선정하였다.
-   - 위험도 분석에서 Hazard별 피해영향범위를 개념 따르기 위해 홍수 재난의 피해영향범위(침수범위)를 나타내는 전국적으로 구축된 환경부 홍수위험지도, 행안부 호우피해예측지도를 사용하였다.
+   - 위험도 분석에서 Hazard별 피해영향범위를 개념 따르기 위해 홍수 재난의 피해영향범위(침수범위)를 나타내는 전국적으로 구축된 [**환경부 홍수위험지도, 행안부 홍수범람예상도**](https://github.com/floodmodel/Grid_based_FDRI/tree/main/Grid_Flood_Hazard_Map)를 사용하였다.
    - 년도별 위험도 변화를 평가할 수 있도록 정부에서 매년(또는 격년)으로 제공되는 지속가능한 대리변수를 사용하였다.
    - 격자단위 분석을 기본으로 하여 필요시 행정구역, 표준유역 등의 범위로 환산하여 사용할 수 있도록 하였다.
-   - 격자로 구축된 자료는 다른 Hazard 와 함께 복합 위험도 지수 개발에도 활용 가능하다. 
+   - [**격자로 구축된 자료**](https://github.com/floodmodel/Grid_based_FDRI/tree/main/Raw_Grid_Data)는 다른 Hazard 와 함께 복합 위험도 지수 개발에도 활용 가능하다. 
    - Capacity 항목은 행안부에서 매년 실시되는 지역안전도 평가에서의 지자체별 평가 내용을 이용하였다.
    
    
@@ -19,8 +19,11 @@
 
 
 
-## 격자데이터 작성용 원본데이터의 메타 정보 </br>
+## 메타 정보 </br>
+
+* 격자데이터 작성용 원본데이터의 메타 정보에 대해 정리한 것이다. 
+* 원본데이터 수집 링크 :  [**국토통계지도**](http://map.ngii.go.kr/ms/map/NlipMap.do?tabGb=statsMap) , [**도로명전자지도**](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=mainJusoLayer) 
 
 ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure1_1.PNG) </br>
 
-- [**국토통계지도**](http://map.ngii.go.kr/ms/map/NlipMap.do?tabGb=statsMap) , [**도로명전자지도**](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=mainJusoLayer) 
+
