@@ -1,7 +1,7 @@
 ## Grid based FDRI 소개
 * 격자기반 홍수피해위험지수(Grid based Flood Damage Risk Index)는  "능동형 하천정보 운영을 통한 다차원 하천관리 체계 구축 및 활용기술 개발(국토부, 2016.10 - 2022.09)" 의 1세부 과제의 연구성과 중 일부로 개발되었다.
 * Grid-based FDRI는 위험도분석방법중 지표를 이용한 정성적 위험도 분석 방법에 속한다. (붉은색)
-![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure2.PNG) </br>
+    ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure2.PNG) </br>
 
 
 
@@ -22,7 +22,6 @@
 
 * 격자데이터 작성용 원본데이터의 메타 정보에 대해 정리한 것이다. 
 * 원본데이터 수집 링크 :  [**국토통계지도**](http://map.ngii.go.kr/ms/map/NlipMap.do?tabGb=statsMap) , [**도로명전자지도**](https://www.juso.go.kr/addrlink/addressBuildDevNew.do?menu=mainJusoLayer) 
-
-![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure1_1.PNG) </br>
+    ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure1_1.PNG) </br>
 
 
