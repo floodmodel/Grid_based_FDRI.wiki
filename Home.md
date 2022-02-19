@@ -14,7 +14,7 @@
    - Capacity 항목중 "예방대책추진, 예방시설정비"는 행안부에서 매년 실시되는 지역안전도 평가에서의 지자체별 평가 결과를 이용하였다.
 
 
-# 세부지표
+## 세부지표
 * Grid based FDRI에서 사용되는 항목별 세부지표(대리변수)는 다음과 같다.  
    ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure3.PNG) </br>
    
