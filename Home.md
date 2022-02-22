@@ -39,6 +39,7 @@
    * 세부지표별 구간별 점수(0.1~1)와 가중치를 적용하고 도출된 항목별 지수에는 표준화 적용
    * 세부지표별 지수에는 엔트로피 가중치, 항목별 유클크리 거리 적용하여 홍수피해위험지수 산정 
        ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure7.PNG) </br>
+       ![](https://github.com/floodmodel/Grid_based_FDRI/blob/main/image/FDRI_figure8.PNG) </br>
 
 
 
