@@ -1,1 +1,1 @@
-1. [**[박사학위논문]격자기반 홍수위험도 평가 방법론 개발 및 적용(2023, 왕원준)**](Reference/[박사학위 논문]격자 기반 홍수위험도 평가 방법론 개발 및 적용_왕원준.pdf)
+1. [**[박사학위논문]격자기반 홍수위험도 평가 방법론 개발 및 적용(2023, 왕원준)**](https://github.com/floodmodel/Grid_based_FDRI/blob/main/Reference/%5B%EB%B0%95%EC%82%AC%ED%95%99%EC%9C%84%20%EB%85%BC%EB%AC%B8%5D%EA%B2%A9%EC%9E%90%20%EA%B8%B0%EB%B0%98%20%ED%99%8D%EC%88%98%EC%9C%84%ED%97%98%EB%8F%84%20%ED%8F%89%EA%B0%80%20%EB%B0%A9%EB%B2%95%EB%A1%A0%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%A0%81%EC%9A%A9_%EC%99%95%EC%9B%90%EC%A4%80.pdf)
